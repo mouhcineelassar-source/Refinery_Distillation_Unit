@@ -67,39 +67,44 @@ Complete automation system for a crude oil distillation unit including:
 ---
 
 ## 📊 Process Flow
+
+```text
 Feed Tank (75%)
-↓
+   │
+   ▼
 Feed Pump (100 m³/h)
-↓
-Heater (350°C)  [PID Controlled]
-↓
+   │
+   ▼
+Heater (350°C) [PID Controlled]
+   │
+   ▼
 Distillation Column
-├─→ Naphtha (110°C) → Cooler → Storage
-├─→ Kerosene (200°C) → Cooler → Storage
-├─→ Diesel (280°C) → Cooler → Storage
-└─→ Asphalt (340°C) → Storage
+   ├── Naphtha  (110°C) → Cooler → Storage
+   ├── Kerosene (200°C) → Cooler → Storage
+   ├── Diesel   (280°C) → Cooler → Storage
+   └── Asphalt  (340°C) → Storage
 
 ---
 
 ## 💻 PLC Program Structure
-📁 Program Blocks:
-├── Main [OB1] - LADDER (23 networks)
-│ ├── System Start/Stop
-│ ├── Equipment Enables
-│ ├── Function Calls (FC1, FC2, FC3)
-│ ├── Alarm Generation
-│ └── Lights & Buzzer
-│
-├── Analog_Scaling [FC1] - LADDER (12 networks)
-│ └── NORM_X + SCALE_X for all 12 sensors
-│
-├── PID_Control [FC2] - LADDER (10 networks) ⭐
-│ └── 10× PID_Compact instances
-│
-└── Output_Scaling [FC3] - LADDER (10 networks)
-│ └── NORM_X + SCALE_X for PID outputs to raw
 
-**Total:** ~55 networks, ~130 tags, 10 Instance DBs
+```text
+📁 Program Blocks:
+Main [OB1] - LADDER (23 networks)
+├── System Start/Stop
+├── Equipment Enables
+├── Function Calls (FC1, FC2, FC3)
+├── Alarm Generation
+└── Lights & Buzzer
+
+Analog_Scaling [FC1] - LADDER (12 networks)
+└── NORM_X + SCALE_X for all 12 sensors
+
+PID_Control [FC2] - LADDER (10 networks) ⭐
+└── 10× PID_Compact instances
+
+Output_Scaling [FC3] - LADDER (10 networks)
+└── NORM_X + SCALE_X for PID outputs to raw values
 
 ---
 
