@@ -68,6 +68,7 @@ Complete automation system for a crude oil distillation unit including:
 
 ## 💻 PLC Program Structure
 
+```text
 📁 Program Blocks:
 Main [OB1] - LADDER (23 networks)
 ├── System Start/Stop
