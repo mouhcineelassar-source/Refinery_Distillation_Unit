@@ -75,6 +75,9 @@ Heater (350°C)  [PID Controlled]
 ↓
 Distillation Column
 ├─→ Naphtha (110°C) → Cooler → Storage
+├─→ Kerosene (200°C) → Cooler → Storage
+├─→ Diesel (280°C) → Cooler → Storage
+└─→ Asphalt (340°C) → Storage
 
 ---
 
@@ -154,6 +157,4 @@ MIT License - Feel free to use for learning purposes.
 ---
 
 
-├─→ Kerosene (200°C) → Cooler → Storage
-├─→ Diesel (280°C) → Cooler → Storage
-└─→ Asphalt (340°C) → Storage
+
