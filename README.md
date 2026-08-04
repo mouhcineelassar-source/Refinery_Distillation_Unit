@@ -66,25 +66,6 @@ Complete automation system for a crude oil distillation unit including:
 
 ---
 
-## 📊 Process Flow
-
-Feed Tank (75%)
-   │
-   ▼
-Feed Pump (100 m³/h)
-   │
-   ▼
-Heater (350°C) [PID Controlled]
-   │
-   ▼
-Distillation Column
-   ├── Naphtha  (110°C) → Cooler → Storage
-   ├── Kerosene (200°C) → Cooler → Storage
-   ├── Diesel   (280°C) → Cooler → Storage
-   └── Asphalt  (340°C) → Storage
-
----
-
 ## 💻 PLC Program Structure
 
 📁 Program Blocks:
