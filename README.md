@@ -83,8 +83,8 @@ Distillation Column
    ├── Kerosene (200°C) → Cooler → Storage
    ├── Diesel   (280°C) → Cooler → Storage
    └── Asphalt  (340°C) → Storage
+```text
 
----
 ---
 
 ## 💻 PLC Program Structure
