@@ -68,7 +68,6 @@ Complete automation system for a crude oil distillation unit including:
 
 ## 📊 Process Flow
 
-```text
 Feed Tank (75%)
    │
    ▼
@@ -83,7 +82,6 @@ Distillation Column
    ├── Kerosene (200°C) → Cooler → Storage
    ├── Diesel   (280°C) → Cooler → Storage
    └── Asphalt  (340°C) → Storage
-```text
 
 ---
 
